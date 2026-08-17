@@ -1,0 +1,10 @@
+{
+  "name": "sunsetv4fresh",
+  "main": "worker.js",
+  "compatibility_date": "2026-08-17",
+  "d1_databases": [
+    {
+      "binding": "DB"
+    }
+  ]
+}
